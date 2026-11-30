@@ -2,47 +2,47 @@
 layout: page
 permalink: /cfp/
 title: Call for Papers
+description: Research papers and position papers for SecTL 2027
 ---
 
-Areas of interest include (but not limited to):
+The 4th ACM Workshop on Secure and Trustworthy Deep Learning Systems (SecTL 2027) will be held in Macau on 13 July 2027, in conjunction with ACM ASIACCS 2027 (12-16 July 2027).
 
-* Robust Deep Learning Systems: Attacks against deep learning systems and corresponding defence
-* Privacy-preserving Deep Learning Systems and Protocols
-* Privacy inference attacks against deep learning systems, e.g., membership/property inference, model extraction, model inversion.
-* Fairness and Equity in Decision Making and intersection among Fairness, Privacy, Robustness, Explainability, Accountability, etc
+We invite research papers and position papers that explore best practices, new methods, and secure design principles for deep learning systems.
+
+### Topics of Interest
+
+Areas of interest include, but are not limited to:
+
+* Robust Deep Learning Systems: Attacks against Deep Learning Systems and Corresponding Defense
+* Privacy-Preserving Deep Learning Systems and Protocols
+* Privacy Inference Attacks against Deep Learning Systems, e.g., Membership/Property Inference, Model Extraction, Model Inversion
+* Fairness and Equity in Decision Making and Intersection among Fairness, Privacy, Robustness, Explainability, Accountability, etc.
 * Machine Unlearning and Verification Mechanism
-* Secure federated systems for decentralised deep learning
+* Secure Federated Systems for Decentralized Deep Learning
 * Transparency and Interpretability of AI
-* Privacy-preserving Graph Neuron Networks
-* Trustworthy deep learning systems for domain speciﬁc applications, e.g., energy, medical AI, smart manufacturing, 5G and 6G networks
-* Security and privacy in on-device deep learning systems and applications
-* Security and Privacy in LLM-integrated systems, e.g, information leakage, prompt injection, prompt privacy
+* Privacy-Preserving Graph Neural Networks
+* Trustworthy Deep Learning Systems for Domain-Specific Applications, e.g., Energy, Medical AI, Smart Manufacturing, 5G and 6G Networks
+* Security and Privacy in On-Device Deep Learning Systems and Applications
+* Security and Privacy in LLM-Integrated Systems, e.g., Information Leakage, Prompt Injection, Prompt Privacy
 
-### **Submission Instructions**
+### Submission Instructions
 
-Paper submission site: **[Submit Your Paper Here](https://sectl25cycle2.hotcrp.com/)**
+<p class="workshop-notice">Submission system: HotCRP. The submission link will be announced.</p>
 
-Submitted papers must not substantially overlap papers that have been published or that are simultaneously submitted to a journal or a conference with proceedings. **All submissions should be appropriately anonymized and a DOUBLE-BLIND REVIEW policy will be applied during the review process.** Submissions must be in double-column ACM SIG Proceedings format (see [here](https://www.acm.org/publications/proceedings-template)) and **should not exceed 12 pages**, including references and appendices.
+Submitted papers must not substantially overlap papers that have been published or that are simultaneously submitted to a journal or a conference with proceedings. All submissions should be appropriately anonymized, and a double-blind review policy will be applied during the review process.
 
-Position papers describing the work in progress are also welcome. Only pdf files will be accepted. Authors of accepted papers must guarantee that their papers will be presented at the workshop. At least one author of the paper must be registered at the appropriate conference rate. Accepted papers will be published in the ACM Digital Library.
+Submissions must be in double-column ACM SIG Proceedings format; see the [ACM proceedings templates](https://www.acm.org/publications/proceedings-template). Both research papers and position papers must not exceed 12 pages, including references and appendices. Only PDF files will be accepted.
 
-### **Important Dates (Two Cycles)**
+Position papers should present well-argued perspectives on broader issues and future directions related to the workshop's topics, including open challenges, technical perspectives, educational aspects, and societal impacts.
 
-<table border=1 frame=hsides rules=rows>
-    <tr style="text-align: center;">
-        <td><strong class="h4">First Cycle</strong></td>
-        <td style="vertical-align: middle"><strong class="h4">Second Cycle</strong></td>
-    </tr>
-    <tr style="text-align: center;">
-        <td>Submission Deadline: <strong>22 Dec 2024 (23:59:59 AoE)</strong></td>
-        <td>Submission Deadline <span style="color: red">(Extended)</span>: <strong>25 Apr 2025 (23:59:59 AoE)</strong></td>
-    </tr>
-    <tr style="text-align: center;">
-        <td>Notification: <strong>3 Feb 2025</strong></td>
-        <td>Notification: <strong>20 May 2025</strong></td>
-    </tr>
-    <tr style="text-align: center;">
-        <td col>Camera-Ready Submission: <strong>16 May 2025</strong></td>
-        <td>Camera-Ready Submission: <strong>27 May 2025</strong></td>
-    </tr>
-</table>
+Authors of accepted papers must guarantee that their papers will be presented at the workshop. At least one author of each paper must be registered at the appropriate conference rate. Accepted papers will be published in the ACM Digital Library.
+
+### Important Dates
+
+{% include important_dates.html %}
+
+The paper submission and author notification dates are proposed and subject to confirmation.
+
+### Contact
+
+For submission enquiries, contact [{{ site.email }}](mailto:{{ site.email }}).

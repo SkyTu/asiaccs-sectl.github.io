@@ -3,12 +3,14 @@ layout: default
 ---
 <div class="post">
 
+  {% if page.desc_title or page.description %}
   <header class="post-header">
-    <h1 class="post-title">{{ page.desc_title }}</h1>
-    <h5 class="post-description">{{ page.description }}</h5>
+    {% if page.desc_title %}<h1 class="post-title">{{ page.desc_title }}</h1>{% endif %}
+    {% if page.description %}<p class="post-description">{{ page.description }}</p>{% endif %}
   </header>
+  {% endif %}
 
-  <article class="post-content {{page.title}} clearfix" style="text-align: justify">
+  <article class="post-content {{page.title}} clearfix">
     {{ content }}
   </article>
 

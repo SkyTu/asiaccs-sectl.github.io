@@ -1,22 +1,29 @@
 # -----------------------------------------------------------------------------
 # Site settings
 # -----------------------------------------------------------------------------
-name: "Secure and Trustworthy Deep Learning Systems (SecTL)"
-email:
+name: "Secure and Trustworthy Deep Learning Systems (SecTL 2027)"
+short_name: "SecTL 2027"
+header_title: "Secure and Trustworthy Deep Learning Systems"
+workshop_title: "Secure and Trustworthy Deep Learning Systems (SecTL) Workshop"
+workshop_date: "13 July 2027"
+workshop_location: "Macau"
+host_conference: "ACM ASIACCS 2027"
+host_conference_url: "https://asiaccs2027.cityu.edu.mo/"
+host_conference_dates: "12-16 July 2027"
+email: xiaoning.liu@rmit.edu.au
 description: > # this means to ignore newlines until "url:"
-  A Venue for Secure and Trustworthy Deep Learning Systems
+  The 4th ACM Workshop on Secure and Trustworthy Deep Learning Systems (SecTL 2027), 13 July 2027, Macau, in conjunction with ACM ASIACCS 2027.
 footer_text: >
   Powered by <a href="http://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
 
-url: https://asiaccs-sectl.github.io # the base hostname & protocol for your site
-baseurl:  # the subpath of your site, e.g. /blog/
+url: https://skytu.github.io # the base hostname & protocol for your site
+baseurl: /asiaccs-sectl.github.io # the subpath of this repository's GitHub Pages site
 last_updated: # leave blank if you don't want to display last updated
 
 # -----------------------------------------------------------------------------
 # Social integration
 # -----------------------------------------------------------------------------
-github_username: neural_compression
+github_username: SkyTu
 twitter_username: # your Twitter handle
 linkedin_username: # your LinkedIn user name
 scholar_userid: # your Google Scholar ID
@@ -25,18 +32,17 @@ medium_username: # your Medium username
 quora_username: # your Quora username
 
 contact_note: >
-  To reach us please open a github issue!
+  Contact the workshop organizers at xiaoning.liu@rmit.edu.au.
 
 google_analytics: UA-XXXXXXXXX # out your google-analytics code
 
 # -----------------------------------------------------------------------------
 # Blog
 # -----------------------------------------------------------------------------
-blog_name: Neural Compression
-blog_description: These are neural compression papers which have been reviewed and accepted.
+blog_name: SecTL 2027 Accepted Papers
+blog_description: Accepted papers will be announced after author notification.
 
 # Pagination
-paginate: 4
 permalink: /accepted/:year/:title/
 paginate_path: /accepted/page:num/
 
@@ -51,7 +57,7 @@ disqus_shortname: # put your disqus shortname
 # Optional features
 show_social_icons:  false
 enable_anchorjs:    false
-enable_katex:       true
+enable_katex:       false
 
 # -----------------------------------------------------------------------------
 # Collections

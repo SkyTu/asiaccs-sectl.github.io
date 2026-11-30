@@ -1,23 +1,57 @@
 .site-header {
-    border-bottom: 1px solid $grey-color-light;
-    background-color: #fff;
-    opacity: 0.95;
-    position:fixed;
+    border-bottom: 1px solid rgba(255, 255, 255, .15);
+    background-color: rgba(48, 48, 48, .8);
+    position: sticky;
     left:0px;
     top:0px;
     width:100%;
     z-index: 50;
+    // Overlap the banner so the translucent navigation reveals its Macau image.
+    margin-bottom: -($nav-height + 1px);
+
+    > .wrapper {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 20px;
+        min-height: $nav-height;
+
+        &::before, &::after { content: none; }
+        > a {
+            display: flex;
+            align-items: center;
+            min-height: $nav-height;
+        }
+    }
 }
 
 .site-title {
     font-size: 20px;
-    line-height: $nav-height;
+    line-height: 1.25;
     letter-spacing: -1px;
     margin-bottom: 0;
 }
+
+@include media-query(1100px) {
+    .site-header .wrapper > a {
+        display: flex;
+        align-items: center;
+        width: calc(100% - 54px);
+        min-height: $nav-height;
+    }
+
+    .site-title {
+        font-size: 16px;
+        line-height: 1.25;
+    }
+}
+
 .site-nav {
-    float: right;
-    line-height: $nav-height;
+    display: flex;
+    align-items: baseline;
+    line-height: $line-height;
+
+    .trigger { display: flex; align-items: baseline; }
 
     .nav-trigger {
         display: none;
@@ -35,12 +69,14 @@
         }
     }
     // added for hamburger
-    @include media-query($on-palm) {
+    @include media-query(1100px) {
         position: absolute;
+        flex-direction: column;
+        align-items: flex-end;
         top: 9px;
         right: $horizontal-spacing-unit / 2;
-        background-color: $background-color;
-        border: 1px solid $grey-color-light;
+        background-color: rgba(48, 48, 48, .8);
+        border: 1px solid rgba(255, 255, 255, .2);
         border-radius: 5px;
         text-align: right;
 
@@ -63,7 +99,7 @@
             text-align: center;
 
             > svg path {
-                fill: $grey-color-dark;
+                fill: #fff;
             }
         }
 
@@ -109,34 +145,54 @@
     }
 }
 
-.header-background .img {
-  background-image: url("../img/hanoi.jpg");
+.header-background {
+  background-color: #363636;
+  background-image: linear-gradient(rgba(0, 0, 0, .53), rgba(0, 0, 0, .53)), url("../img/macau-panorama.webp");
   background-size: cover;
+  background-position: center 48%;
   background-repeat: no-repeat;
-
-  background-position: center center;
-  height: 20em;
-  margin-bottom: 2em;
-  margin-top: -2.7em;
-}
-
-.header-background .text {
-  margin-top: -23em;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, .35);
+  padding: (48px + $nav-height + 1px) 0 48px;
+  margin-bottom: 42px;
   text-align: center;
-  font-size: 0.875em;
-  margin-left: 2em;
-  margin-right: 2em;
-  padding-bottom: 15em;
-  color: White;
-  font-weight: bold;
-}
 
-.header-background .text h1 {
-  font-weight: bold;
-  background: rgba(0, 0, 0, 0.5);
-}
+  .wrapper { max-width: 1400px; }
 
+  h1 {
+    font-size: 30px;
+    line-height: 1.3;
+    font-weight: bold;
+    margin: 0;
+  }
 
-.header-background .text h2 {
-  font-weight: bold;
+  p { color: inherit; }
+
+  .workshop-edition {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: normal;
+    margin: 0;
+  }
+
+  .workshop-location {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0;
+  }
+
+  .workshop-conference {
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0;
+
+    a { color: lightcoral; }
+    a:hover { text-decoration: underline; }
+  }
+
+  @include media-query($on-palm) {
+    padding: (32px + $nav-height + 1px) 0 32px;
+    h1, .workshop-location, .workshop-conference { font-size: 24px; }
+  }
 }

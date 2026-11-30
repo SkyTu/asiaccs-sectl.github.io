@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
   {% include head.html %}
 
@@ -8,12 +8,18 @@
     {% include header.html %}
 
 
-    <div class="page-content">
-      <div class="header-background"><div class="img"></div><div class="text"><h1>Secure and Trustworthy Deep Learning Systems (SecTL) Workshop<br>August 2025, Ha Noi, Vietnam<br>co-located with <a href="https://asiaccs2025.hust.edu.vn" style="color:lightcoral">ACM ASIACCS 2025</a></h1></div></div>
+    <main class="page-content" id="main-content">
+      <section class="header-background" aria-label="Workshop information">
+        <div class="wrapper">
+          <h1>{{ site.workshop_title }}</h1>
+          <p class="workshop-location">{{ site.workshop_date }}, {{ site.workshop_location }}</p>
+          <p class="workshop-conference">co-located with <a href="{{ site.host_conference_url }}">{{ site.host_conference }}</a></p>
+        </div>
+      </section>
       <div class="wrapper">
         {{ content }}
       </div>
-    </div>
+    </main>
 
     {% include footer.html %}
 

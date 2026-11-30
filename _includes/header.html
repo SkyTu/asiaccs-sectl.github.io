@@ -2,11 +2,9 @@
 
   <div class="wrapper">
 
-    <a href="{{ site.baseurl | prepend: site.url }}">
+    <a href="{{ '/' | relative_url }}" aria-label="{{ site.name }} home">
     <span class="site-title">
-        {% assign name = site.name | split: ' ' %}
-        <!--<strong>{{ site.name }}</strong>-->
-        {{ site.name }}
+        {{ site.header_title }}
     </span>
     </a>
 
@@ -26,7 +24,7 @@
         <!-- Pages -->
         {% for page in site.pages %}
           {% if page.title %}
-            <a class="page-link" href="{{ page.url | prepend: site.baseurl | prepend: site.url }}">{{ page.title }}</a>
+            <a class="page-link" href="{{ page.url | relative_url }}">{{ page.title }}</a>
           {% endif %}
         {% endfor %}
 
