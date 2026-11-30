@@ -41,8 +41,6 @@ Authors of accepted papers must guarantee that their papers will be presented at
 
 {% include important_dates.html %}
 
-The paper submission and author notification dates are proposed and subject to confirmation.
-
 ### Contact
 
 For submission enquiries, contact [{{ site.email }}](mailto:{{ site.email }}).
